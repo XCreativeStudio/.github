@@ -17,8 +17,9 @@ One product, one repo. Code and product ship together.
 | :--- | :--- | :--- | :--- |
 | **[postMessage Catcher](https://xcreative.dev/en/postmessage-catcher)** | A DevTools panel that records `window.postMessage` traffic from every frame — parsed, attributed, and kept across reloads. | TypeScript · WXT · React | [Store](https://chromewebstore.google.com/detail/postmessage-catcher/henlmhlhpgnkeecjjcbhhcfmecohnilo) · [Code](https://github.com/XCreativeStudio/postMessage-catcher) |
 | **[Changicon](https://xcreative.dev/en/customize-tab-icon)** | Gives any page its own favicon — an emoji, two letters, a line icon or an uploaded image — for one page, one subdomain, or a whole site. | TypeScript · WXT · React · Tailwind | [Store](https://chromewebstore.google.com/detail/changicon/pcnnpfojchdoapfnaanpibdkjbdmglhi) · [Code](https://github.com/XCreativeStudio/customize-tab-icon) |
+| **[cws-release](https://xcreativestudio.github.io/cws-release/)** | A zero-dependency CLI for the Chrome Web Store API v2 — upload, submit for review, check the real publishing status, and get the exact reason when the store refuses. Ships an agent skill. | JavaScript · Node.js · GitHub Actions | [npm](https://www.npmjs.com/package/cws-release) · [Code](https://github.com/XCreativeStudio/cws-release) |
 
-More are on the way. Each new product gets its own repo here.
+More are on the way. Each new product gets its own repo here — including the tools I built to ship the ones above.
 
 ## How I work
 

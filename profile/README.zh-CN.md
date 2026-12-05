@@ -18,8 +18,9 @@
 | :--- | :--- | :--- | :--- |
 | **[postMessage Catcher](https://xcreative.dev/zh/postmessage-catcher)** | 一个 DevTools 面板，抓取每一帧里的 `window.postMessage` 消息——解析好的、带发送方归属的，刷新后还在。 | TypeScript · WXT · React | [商店](https://chromewebstore.google.com/detail/postmessage-catcher/henlmhlhpgnkeecjjcbhhcfmecohnilo) · [源码](https://github.com/XCreativeStudio/postMessage-catcher) |
 | **[Changicon](https://xcreative.dev/zh/customize-tab-icon)** | 给任意网页换一个自己的图标——emoji、两个字母、线性图标或上传图片——按单个页面、子域名或整个站点生效。 | TypeScript · WXT · React · Tailwind | [商店](https://chromewebstore.google.com/detail/changicon/pcnnpfojchdoapfnaanpibdkjbdmglhi) · [源码](https://github.com/XCreativeStudio/customize-tab-icon) |
+| **[cws-release](https://github.com/XCreativeStudio/cws-release)** | 用 Chrome Web Store API v2 发布 Chrome 扩展的零依赖 CLI——上传、提交审核、查真实发布状态，被商店拒绝时给出确切原因。自带 agent skill。 | JavaScript · Node.js · GitHub Actions | [npm](https://www.npmjs.com/package/cws-release) · [源码](https://github.com/XCreativeStudio/cws-release) |
 
-还有在做的。新项目各自建仓，放在这里。
+还有在做的。新项目各自建仓，放在这里——也包括为了把上面这些发出去而做的工具。
 
 ## 怎么做的
 
